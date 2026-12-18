@@ -30,6 +30,7 @@ PNG files were resized to 120 px high.
 | File | Venue | Source |
 |---|---|---|
 | icml.svg | ICML | https://icml.cc/ (site logo, https://icml.cc/static/core/img/ICML-logo.svg) |
+| iclr.svg | ICLR | https://iclr.cc/ (site logo, https://iclr.cc/static/core/img/ICLR-logo.svg) |
 | neurips.svg | NeurIPS | https://neurips.cc/ (site logo, https://neurips.cc/static/core/img/NeurIPS-logo.svg, with a viewBox added so it scales) |
 | aaai.svg | AAAI | https://commons.wikimedia.org/wiki/File:AAAI_logo_(2023).svg (public domain per Commons) |
 | acl.svg | ACL | https://commons.wikimedia.org/wiki/File:Association_for_Computational_Linguistics_logo.svg (public domain per Commons) |

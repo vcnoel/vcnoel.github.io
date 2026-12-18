@@ -46,7 +46,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Source+Serif+4:opsz,wght@8..60,600&amp;display=swap">
     <link rel="stylesheet" href="assets/css/site.css?v=9708e03f">
-    <script src="assets/js/announcements.js?v=e66e7702" defer></script>
+    <script src="assets/js/announcements.js?v=660c5219" defer></script>
     <script src="assets/js/site.js?v=6c014c2e" defer></script>
 
     <script type="application/ld+json">
@@ -164,7 +164,8 @@
                     <p class="hero-position">Research Scientist, AI safety and interpretability</p>
                     <p class="hero-sentence">I turn training-free signals from inside language models into tools people deploy.</p>
                     <ul class="chip-list" role="list" aria-label="Highlights">
-                        <li class="chip">ICML 2026 main track</li>
+                        <li class="chip">ICLR 2027 and ICML 2026 main tracks</li>
+                        <li class="chip">Best Paper Award, NeurIPS 2026 SLM-Agent Workshop</li>
                         <li class="chip">Best Presentation Award, AAAI 2026</li>
                         <li class="chip"><span><a href="#spectral-trust">spectral-trust</a>, used in work by researchers at Cornell, Goodfire AI, Imperial and École polytechnique</span></li>
                     </ul>
@@ -383,12 +384,12 @@
             </div>
         </section>
 
-        <!-- 5. Publications: five selected, the full list and the topic filter behind the toggle -->
+        <!-- 5. Publications: six selected, the full list and the topic filter behind the toggle -->
         <section class="section" id="publications" aria-labelledby="publications-title">
             <div class="wrap reveal">
                 <div class="section-head">
                     <h2 id="publications-title">Selected publications</h2>
-                    <p class="lede">Five papers that show the range of the work. The full list is one click away.</p>
+                    <p class="lede">Six papers that show the range of the work. The full list is one click away.</p>
                 </div>
 
                 <div class="filter-bar" role="group" aria-label="Filter publications by topic" data-filter-for="pub-list" data-filter-status="pub-status" data-filter-toggle="pub-toggle">
@@ -404,6 +405,14 @@
                 <p class="visually-hidden" id="pub-status" aria-live="polite"></p>
 
                 <ol class="pub-list" id="pub-list" role="list">
+                    <li class="pub" id="pub-probe-direction" data-tags="interpretability safety" data-featured>
+                        <span class="pub-year"><img class="venue-mark" src="assets/logos/iclr.svg" alt="" width="40" height="18">2027</span>
+                        <div>
+                            <h3 class="pub-title">A Probe Direction Is a Property of Its Prompt</h3>
+                            <p class="pub-line"><span class="pub-authors"><span class="me">V. Noël</span></span> <span class="venue is-main">ICLR 2027, main track</span></p>
+                        </div>
+                        <span class="pub-links"><a class="text-link" href="https://arxiv.org/abs/2608.13329" target="_blank" rel="noopener">Paper</a> <a class="text-link" href="posts/probe-direction.html">Blog</a></span>
+                    </li>
                     <li class="pub" id="pub-geometry-of-reason" data-tags="interpretability" data-featured>
                         <span class="pub-year"><img class="venue-mark" src="assets/logos/icml.svg" alt="" width="40" height="18">2026</span>
                         <div>
@@ -416,7 +425,7 @@
                         <span class="pub-year"><img class="venue-mark" src="assets/logos/neurips.svg" alt="" width="40" height="18">2026</span>
                         <div>
                             <h3 class="pub-title">An Error in the Context Is a Demonstration: Measuring Error Contagion in Small-Model Agents</h3>
-                            <p class="pub-line"><span class="pub-authors"><span class="me">V. Noël</span></span> <span class="venue">NeurIPS 2026, SLM-Agent Workshop</span></p>
+                            <p class="pub-line"><span class="pub-authors"><span class="me">V. Noël</span></span> <span class="venue">NeurIPS 2026, SLM-Agent Workshop</span> <span class="venue is-award">Best Paper Award</span></p>
                         </div>
                     </li>
                     <li class="pub" data-tags="interpretability alignment safety" data-featured>
@@ -520,6 +529,14 @@
                     <p class="lede">Papers, releases and events.</p>
                 </div>
                 <ol class="news-list" role="list">
+                    <li class="news-item">
+                        <span class="news-kind">Paper <time datetime="2026-12">Dec 2026</time></span>
+                        <p><a href="#pub-probe-direction">A Probe Direction Is a Property of Its Prompt</a> accepted at ICLR 2027, main track. The <a href="posts/probe-direction.html">blog post</a> gives the short version.</p>
+                    </li>
+                    <li class="news-item">
+                        <span class="news-kind">Award <time datetime="2026-12">Dec 2026</time></span>
+                        <p>Best Paper Award at the NeurIPS 2026 SLM-Agent Workshop for <a href="#pub-error-contagion">An Error in the Context Is a Demonstration</a>.</p>
+                    </li>
                     <li class="news-item">
                         <span class="news-kind">Release</span>
                         <p><a href="software/spectral-trust.html#numeric-053">spectral-trust 0.5.3: numerical in-context learning</a>. Dynamics generators, a token-preserving shuffle, multi-step rollout and a sink intervention for studying how models continue number sequences, after Bao et al. (EACL 2027). <a href="https://pypi.org/project/spectral-trust/0.5.3/">PyPI</a></p>
@@ -647,9 +664,10 @@
                             <h3>More from Devoteam</h3>
                             <ul>
                                 <li>Built HalluGraph, a knowledge-graph provenance verifier for legal RAG that runs as an internal microservice. It reaches an AUC of 0.874 at detecting evidence that does not support the answer. Its blind spots were measured and documented before integration. Best Presentation Award, AAAI 2026.</li>
+                                <li>Showed that linear probes for whether a model believes it is being evaluated partly measure the prompt wrapper used to build them, not the model, and what their AUROC depends on per model and with scale (ICLR 2027, main track).</li>
                                 <li>Showed that sycophancy is often carried by a single layer and can be suppressed by a closed-form, reversible weight edit, from 39.5% to 14.8% on a thousand-item benchmark. The cost on arithmetic reasoning was measured. No retraining and no inference overhead.</li>
                                 <li>Developed a graph signal processing framework that locates load-bearing attention circuits from weights alone, giving a training-free reasoning probe that verifies valid reasoning at 95.6% accuracy (ICML 2026, main track).</li>
-                                <li>Measured how errors spread through agent pipelines. One wrong step left in context raises the failure rate of later, logically unrelated steps by about seven percentage points, and a stronger model is no more resistant. Built spectral kill switches that detect contamination before the next call.</li>
+                                <li>Measured how errors spread through agent pipelines. One wrong step left in context raises the failure rate of later, logically unrelated steps by about seven percentage points, and a stronger model is no more resistant (Best Paper Award, NeurIPS 2026 SLM-Agent Workshop). Built spectral kill switches that detect contamination before the next call.</li>
                                 <li>Validated these methods across five model families, from one to fourteen billion parameters. Work with a consulting organisation of about ninety people.</li>
                             </ul>
                             <h3 class="cv-label">More from the PhD</h3>

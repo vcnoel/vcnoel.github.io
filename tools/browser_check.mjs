@@ -447,7 +447,7 @@ async function main() {
                         await press('#details summary');
                         const res = { ...before, filterHidden, expanded, filterShown, agents, collapsed, newsOpen, skillsOpen };
                         report.push('  interactions: ' + JSON.stringify(res));
-                        if (!(res.shown === 5 && res.filterHidden && res.expanded === res.all && res.filterShown && res.agents === 4 && res.collapsed === 5)) errors.push(`${label}: publication toggle or filter failed: ${JSON.stringify(res)}`);
+                        if (!(res.shown === 6 && res.filterHidden && res.expanded === res.all && res.filterShown && res.agents === 4 && res.collapsed === 6)) errors.push(`${label}: publication toggle or filter failed: ${JSON.stringify(res)}`);
                         if (!(res.newsShown === res.newsTop && res.newsTop < res.news && res.newsOpen === res.news)) errors.push(`${label}: news toggle failed: ${JSON.stringify(res)}`);
                         if (!res.skillsOpen) errors.push(`${label}: details toggle failed`);
                         if (mobile && lay.demo) report.push('  demo: ' + JSON.stringify(lay.demo));
